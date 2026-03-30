@@ -5,7 +5,7 @@ first step is to set the working directory. That is, set the path from which R w
 Then load the data into R and view the different sessions (Head, structure, dim, and check for missing values).
 ```
 getwd()
-setwd("C:/Users/user/Documents/Hackbio Internship Materials")
+setwd("C:/Users/user/Documents/")
 glio_data <- read.csv(file = 'glioblastoma.csv', header = TRUE, row.names = 1)
 head(glio_data)
 str(glio_data)
